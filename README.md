@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/aaditya-loops/leetcodesolution/tree/master/0128-longest-consecutive-sequence) |
+| [0242-valid-anagram](https://github.com/aaditya-loops/leetcodesolution/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/aaditya-loops/leetcodesolution/tree/master/0560-subarray-sum-equals-k) |
 ## Union-Find
 |  |
@@ -148,5 +149,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/aaditya-loops/leetcodesolution/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/aaditya-loops/leetcodesolution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/aaditya-loops/leetcodesolution/tree/master/0344-reverse-string) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/aaditya-loops/leetcodesolution/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
