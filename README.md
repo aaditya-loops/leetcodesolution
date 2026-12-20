@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/aaditya-loops/leetcodesolution/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aaditya-loops/leetcodesolution/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/aaditya-loops/leetcodesolution/tree/master/0204-count-primes) |
+| [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/aaditya-loops/leetcodesolution/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/aaditya-loops/leetcodesolution/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/aaditya-loops/leetcodesolution/tree/master/0733-flood-fill) |
@@ -45,10 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aaditya-loops/leetcodesolution/tree/master/0560-subarray-sum-equals-k) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/aaditya-loops/leetcodesolution/tree/master/0542-01-matrix) |
 | [1463-cherry-pickup-ii](https://github.com/aaditya-loops/leetcodesolution/tree/master/1463-cherry-pickup-ii) |
 ## Matrix
@@ -159,5 +162,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
 | [1539-kth-missing-positive-number](https://github.com/aaditya-loops/leetcodesolution/tree/master/1539-kth-missing-positive-number) |
+## Greedy
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
