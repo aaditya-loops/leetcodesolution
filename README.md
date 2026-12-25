@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/aaditya-loops/leetcodesolution/tree/master/1020-number-of-enclaves) |
 | [1463-cherry-pickup-ii](https://github.com/aaditya-loops/leetcodesolution/tree/master/1463-cherry-pickup-ii) |
 | [1539-kth-missing-positive-number](https://github.com/aaditya-loops/leetcodesolution/tree/master/1539-kth-missing-positive-number) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aaditya-loops/leetcodesolution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aaditya-loops/leetcodesolution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/aaditya-loops/leetcodesolution/tree/master/0560-subarray-sum-equals-k) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aaditya-loops/leetcodesolution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/aaditya-loops/leetcodesolution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/aaditya-loops/leetcodesolution/tree/master/0344-reverse-string) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aaditya-loops/leetcodesolution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## String
 |  |
 | ------- |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/aaditya-loops/leetcodesolution/tree/master/0242-valid-anagram) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aaditya-loops/leetcodesolution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Search
 |  |
 | ------- |
@@ -172,4 +176,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/aaditya-loops/leetcodesolution/tree/master/0410-split-array-largest-sum) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aaditya-loops/leetcodesolution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/aaditya-loops/leetcodesolution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
